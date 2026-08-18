@@ -23,6 +23,9 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [3.0.0] - 2026-03-09
 
+Adds the ability to reverse a block. Everything else was already in 1.0.0; the
+full list is kept here so this entry stands on its own.
+
 ### Added
 
 - Filter the following list five ways: everyone, not following back, mutuals,
@@ -46,5 +49,27 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [1.0.0] - 2026-03-09
+
+First tagged version. Everything listed under 3.0.0 was already present here
+except unblocking.
+
+### Added
+
+- Mutual check engine that scans the following, followers and blocked lists.
+- Filters for not following back, mutuals, fans and blocked users.
+- Bulk unfollow, block and follow on the current selection.
+- Anti-ban pacing with configurable minimum and maximum delay and an automatic
+  pause after a set number of actions.
+- Export the filtered list to a TXT file.
+- Interface in English, Turkish and Spanish.
+
+> **Note on numbering.** The `v1.0.0` tag carries a script that reports itself as
+> version 2.0.0 in its header. The tag is the authoritative reference point for
+> this entry. Numbering is consistent from 3.0.0 onward.
+
+---
+
 [Unreleased]: https://github.com/Miabeyefendi/Letterboxd-Munfollow/compare/v3.0.0...HEAD
-[3.0.0]: https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/tag/v3.0.0
+[3.0.0]: https://github.com/Miabeyefendi/Letterboxd-Munfollow/compare/v1.0.0...v3.0.0
+[1.0.0]: https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/tag/v1.0.0
