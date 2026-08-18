@@ -1,85 +1,222 @@
-# 🎬 Letterboxd Unfollow - En Gelişmiş Letterboxd Toplu Takip Bırakma Aracı
-
 <div align="center">
-  
-  [![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/Miabeyefendi/letterboxdunfollow)
-  [![Letterboxd](https://img.shields.io/badge/Platform-Letterboxd-00e054?style=for-the-badge&logo=letterboxd&logoColor=white)](https://letterboxd.com)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-  <h3>
-    <a href="README.md">English 🇬🇧</a> | Türkçe 🇹🇷 | <a href="README_ES.md">Español 🇪🇸</a>
-  </h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
+  <img src="./assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
+</picture>
+
+# Letterboxd-Munfollow
+
+**Letterboxd'da seni geri takip etmeyenleri bul, sonra toplu olarak takipten çık, engelle veya engeli kaldır. Tarayıcı konsolunda çalışır, kurulum yok, şifre yok.**
+
+[![Lisans: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
+[![Sürüm](https://img.shields.io/github/v/release/Miabeyefendi/Letterboxd-Munfollow?style=for-the-badge&color=F59E0B&label=version)](https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest)
+[![Platform](https://img.shields.io/badge/Browser_Console-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](#-kurulum)
+[![Durum](https://img.shields.io/badge/status-active-22C55E?style=for-the-badge)](#)
+[![Yazar](https://img.shields.io/badge/by-Miabeyefendi-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miabeyefendi)
+
+[English](./README.md) · **Türkçe** · [Español](./README_ES.md) · [简体中文](./README_ZH.md) · [Русский](./README_RU.md)
+
+[Kurulum](#-kurulum) · [Özellikler](#-öne-çıkanlar) · [Kullanım](#-hızlı-başlangıç) · [Ayarlar](#️-yapılandırma) · [Değişiklikler](./CHANGELOG.md)
+
+<a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest">
+  <img src="./assets/btn-download.svg" height="52" alt="En son sürümü indir">
+</a>
+<a href="./CHANGELOG.md">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-changelog-dark.svg">
+    <img src="./assets/btn-changelog.svg" height="52" alt="Değişiklikler">
+  </picture>
+</a>
 
 </div>
 
 ---
 
-> **Saatlerce elle takip bırakmaktan sıkıldınız mı?** Letterboxd Unfollow, Letterboxd takip listenizi doğrudan tarayıcı konsolunuzdan temizlemek için tasarlanmış güçlü, güvenli ve akıllı bir JavaScript aracıdır.
+## ✨ Öne çıkanlar
 
-## ⚡ Neden Letterboxd Unfollow?
-
-Çoğu otomasyon aracı şüphelidir ve sizden kimlik bilgilerinizi ister. **Letterboxd Unfollow farklıdır.**
-Tamamen tarayıcınızda çalışır; şifre paylaşımı yok, şüpheli üçüncü taraf istekleri yok. Hesabınızı güvende tutmak için rastgele gecikmeler, güvenlik molaları ve akıllı tarama ile doğal gezinme davranışını taklit eder.
-
-### 🚀 Temel Özellikler
-
-*   **🛡️ Gelişmiş Anti-Ban Sistemi:** Hesabınızı güvende tutmak için ayarlanabilir min/max gecikmeler ve otomatik mola mekanizmaları.
-*   **🎯 Akıllı Filtreleme:**
-    *   **Geri Takip Etmeyenler** (Takip ettiğiniz ama sizi takip etmeyenler).
-    *   **Karşılıklı Takip** (İkiniz de birbirinizi takip ediyorsunuz).
-    *   **Hayranlar** (Sizi takip ediyor ama siz takip etmiyorsunuz).
-    *   **Engellenen Kullanıcılar**.
-*   **⚙️ Toplu İşlemler:** Seçilenleri Takipten Çık, Seçilenleri Engelle veya Seçilenleri Takip Et işlemlerini tek seferde yapın.
-*   **📤 Listeyi Dışa Aktar (TXT):** Filtrelenmiş kullanıcı listenizi metin dosyası olarak kaydedin.
-*   **🌍 Çoklu Dil Desteği:** İngilizce 🇬🇧, Türkçe 🇹🇷, İspanyolca 🇪🇸.
-*   **📊 Canlı İstatistikler:** Takip Edilen, Takipçiler, Geri Takip Etmeyenler, Karşılıklı, Hayranlar, Engellenen, Seçilen, Takipten Çıkılan ve Engellenen sayıları anlık olarak görün.
-*   **⚡ Kurulum Gerektirmez:** Doğrudan Google Chrome / Edge / Firefox konsolunda çalışır.
-*   **🔍 Kullanıcı Adını Otomatik Algılar** — Bir profil sayfasındaysanız URL'den kullanıcı adınızı otomatik olarak algılar.
+- **Hiçbir şey kurulmuyor, hiçbir şey paylaşılmıyor** - tek bir script, kendi tarayıcı konsoluna, zaten giriş yapmış olduğun sayfada. Eklenti yok, exe yok, kimseye verilen şifre yok.
+- **Takip listeni beş şekilde ayır** - herkes, geri takip etmeyenler, karşılıklılar, seni takip edip senin etmediğin hayranlar, ve engellediklerin.
+- **Toplu takipten çıkma, engelleme, engel kaldırma ve takip etme** - istediğin satırları seç, işlemi bir kez çalıştır.
+- **Ban önleyici tempolama** - her işlem arasında alt ve üst sınırı ayarlanabilir rastgele bekleme, ayrıca her N işlemde bir belirlediğin süre kadar otomatik mola.
+- **Canlı istatistik** - takip edilen, takipçi, geri takip etmeyen, karşılıklı, hayran, engelli, seçili ve tamamlanan işlem sayacı.
+- **TXT olarak dışa aktarma** - işlem yapmadan önce filtrelenmiş listeyi kaydet.
+- **Üç dilde arayüz** - İngilizce, Türkçe ve İspanyolca, panelin içinden değiştirilir.
+- **Kullanıcı adı otomatik algılanır** - zaten bir profil sayfasındaysan script alanı senin için doldurur.
 
 ---
 
-## 🛠️ Kurulum ve Kullanım
+## 📦 Kurulum
 
-Şüpheli `.exe` dosyaları veya tarayıcı eklentisi indirmenize gerek yok. Sadece tarayıcı konsolunuzu kullanın.
+### Gereksinimler
 
-1.  **Letterboxd'u Açın:** Bilgisayarınızdan [letterboxd.com](https://letterboxd.com/) adresine gidin ve giriş yapın.
-2.  **Konsolu Açın:**
-    *   **Chrome/Edge:** `F12` tuşuna veya `Ctrl + Shift + J` (Mac'te Cmd + Option + J) tuşlarına basın.
-    *   **Firefox:** `Ctrl + Shift + K` tuşlarına basın.
-3.  **Scripti Yapıştırın:** `letterboxd-unfollow-check.js` dosyasındaki tüm kodu kopyalayın ve konsola yapıştırın.
-4.  **Çalıştırın:** `Enter` tuşuna basın.
-5.  **Keyfini Çıkarın:** Letterboxd Unfollow kontrol paneli ekranınızda belirecektir.
+| | |
+|---|---|
+| Tarayıcı | Masaüstünde Chrome, Edge veya Firefox |
+| Hesap | Giriş yapmış olduğun bir Letterboxd hesabı |
+| Kurulum | Yok. Bu tek dosyalık bir konsol scripti. |
 
----
+![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=A78BFA)
+![Letterboxd](https://img.shields.io/badge/Letterboxd-1E293B?style=for-the-badge&logo=letterboxd&logoColor=A78BFA)
 
-## ⚙️ Yapılandırma (Kontrol Paneli)
+### Scripti al
 
-Script çalıştıktan sonra her şeyi özelleştirebilirsiniz:
+[`letterboxd-unfollow-check.js`](./letterboxd-unfollow-check.js) dosyasını aç ve tamamını kopyala. Programın tamamı bu.
 
-| Ayar | Açıklama | Önerilen |
-| :--- | :--- | :--- |
-| **Kullanıcı Adı** | Letterboxd kullanıcı adınız (mümkün olduğunda otomatik algılanır). | Profiliniz |
-| **Min/Max Gecikme** | İnsan gibi görünmek için işlemler arası rastgele bekleme süresi. | 3sn - 10sn |
-| **Otomatik Mola** | X işlem sonra otomatik mola verir. | Her 50 kullanıcıda bir |
-| **Mola Süresi** | Otomatik mola tetiklendiğinde ne kadar süre bekleneceği. | 60sn |
-| **Filtre Türü** | Listede kimlerin görüneceğini seçin (Örn: Sadece Geri Takip Etmeyenler). | Kullanıcı tercihi |
-| **Sıralama** | Listeyi A→Z veya Z→A olarak sıralayın. | Kullanıcı tercihi |
-| **Listeyi Dışa Aktar (TXT)** | Görüntülenen kullanıcı listesini `.txt` dosyası olarak indirin. | — |
+<details>
+<summary><b>Klonlamayı mı tercih edersin?</b></summary>
 
----
+```bash
+git clone https://github.com/Miabeyefendi/Letterboxd-Munfollow.git
+```
 
-## ⚠️ Sorumluluk Reddi
+Scriptin derleme adımı ve bağımlılığı yok. `.js` dosyasını aç, içeriğini kopyala.
 
-**Bu aracı sorumlu bir şekilde kullanın.**
-Letterboxd Unfollow güvenlik özellikleri (gecikmeler, molalar) içerse de, Letterboxd'un takip/takipten çıkma/engelleme işlemlerinde hız sınırları olabilir.
-*   Kısa sürede yüzlerce hesap üzerinde toplu işlem **yapmayın**.
-*   Gecikme süresini 0 saniye **yapmayın**.
-*   Bu araç yalnızca eğitim amaçlıdır. Hesabınızda oluşabilecek kısıtlamalardan veya engellemelerden geliştirici sorumlu değildir.
+</details>
 
 ---
 
-## 🌟 Destek
+## 🚀 Hızlı başlangıç
 
-Bu araç Letterboxd hesabınızı temizlemenize yardımcı olduysa, lütfen repoya bir **Star ⭐** verin!
+1. [letterboxd.com](https://letterboxd.com/) adresine git ve giriş yap.
+2. Konsolu aç. Chrome ve Edge'de `F12` veya `Ctrl + Shift + J`, Firefox'ta `Ctrl + Shift + K`. Mac'te `Cmd + Option + J`.
+3. Scriptin tamamını yapıştır ve Enter'a bas.
+4. Kontrol paneli sayfada belirir. **Start Scan** düğmesine bas.
 
-*Geliştirici: [@miabeyefendi](https://github.com/Miabeyefendi) — [Letterboxd Profili](https://letterboxd.com/miabeyefendi/)*
+Script `letterboxd.com` dışında hiçbir yerde çalışmayı reddediyor, yanlış sayfada yapıştırırsan hiçbir şey olmaz.
+
+Tarama bittiğinde sayılar ve kullanıcı listesi gelir. Bir filtre seç, istediğin satırları işaretle, sonra bir işlem çalıştır. Onaylamadan hiçbir şey olmaz.
+
+> **İlk toplu işlemden önce tempolama ayarlarını oku.** Varsayılanlar bilerek yavaş. Hesapları işaretlettiren şey aracın kendisi değil, kısa sürede yüzlerce istek yapmak.
+
+---
+
+## ⚙️ Yapılandırma
+
+Her şey panelden ayarlanır, dosyada hiçbir şey düzenlenmez.
+
+| Grup | Ayar | Ne yapar |
+|---|---|---|
+| Settings | Username | Kimin takip listesinin taranacağı. Mümkünse URL'den doldurulur. |
+| Filters | Filter type | Tümü, geri takip etmeyenler, karşılıklılar, hayranlar, engelliler |
+| Filters | Sort direction | A'dan Z'ye veya Z'den A'ya |
+| Anti-Ban | Min delay | İşlemler arası rastgele beklemenin alt sınırı, saniye |
+| Anti-Ban | Max delay | Aynı beklemenin üst sınırı |
+| Anti-Ban | Auto pause | Bu kadar işlemden sonra mola ver |
+| Anti-Ban | Pause duration | Molanın süresi, saniye |
+
+**Tempolama, sade haliyle.** Script her işlemden önce `min delay` ile `max delay` arasında rastgele bir süre bekler, `auto pause` kadar işlem tamamlandığında ise `pause duration` boyunca tamamen durur. Gecikmeleri düşürmek aracı daha iyi yapmaz, sadece daha az insana benzetir.
+
+---
+
+## 📖 Belgeler
+
+- [**Değişiklikler**](./CHANGELOG.md) - her sürümde ne değişti
+- [**Katkıda bulunma**](./CONTRIBUTING.md) - nasıl değişiklik gönderilir
+- [**Güvenlik**](./SECURITY.md) - zafiyet nasıl özel olarak bildirilir
+
+---
+
+## ❓ Sık sorulanlar
+
+<details>
+<summary><b>Bu hesabımı bandırır mı?</b></summary>
+
+Bir insandan hızlı hareket eden her araç fark edilebilir. Bu araç kendini rastgele gecikmeler ve planlı molalarla insan hızında tutuyor ama hiçbir tempolama garanti değildir. Gecikmeleri cömert tut, küçük gruplar halinde çalış ve kısa aralıklarla tekrar tekrar çalıştırma. Riski sen üstleniyorsun, Sorumluluk Reddi'ne bak.
+
+</details>
+
+<details>
+<summary><b>Şifremi vermem gerekiyor mu?</b></summary>
+
+Hayır, verse de kullanamaz. Script zaten giriş yapmış olduğun sayfanın içinde çalışıyor ve o oturumu kullanıyor, tıpkı düğmelere kendin tıklaman gibi. Kimlik bilgilerini asla görmez ve hiçbir üçüncü tarafa hiçbir şey göndermez.
+
+</details>
+
+<details>
+<summary><b>Karşılıklı ile hayran arasındaki fark ne?</b></summary>
+
+Karşılıklı, seni takip eden ve senin de takip ettiğin kişidir. Hayran, seni takip eden ama senin geri takip etmediğin kişidir. "Geri takip etmeyen" ise bunun tersi: sen takip ediyorsun, o etmiyor.
+
+</details>
+
+<details>
+<summary><b>Panel açılmadı.</b></summary>
+
+`letterboxd.com` üzerinde olduğundan ve konsolun hata vermediğinden emin ol. Bazı tarayıcılar yapıştırılan kodu kabul etmeden önce konsola bir kez `allow pasting` yazmanı istiyor.
+
+</details>
+
+<details>
+<summary><b>Toplu engellemeyi geri alabilir miyim?</b></summary>
+
+Evet, engellenmiş kullanıcıları seç ve **Unblock Selected** kullan. Engelleme yine de buradaki en sert işlem, bu yüzden script çalıştırmadan önce ayrı bir onay istiyor.
+
+</details>
+
+<details>
+<summary><b>Yarısında durdu.</b></summary>
+
+Sekmeyi kapatmak veya yenilemek çalışmayı bitirir. Tamamlanmış işlemler tamamlanmış kalır. Yeniden tara, liste güncel durumu gösterir.
+
+</details>
+
+---
+
+## 🤝 Katkıda bulunma
+
+Katkılar memnuniyetle karşılanır. Önce [CONTRIBUTING.md](./CONTRIBUTING.md) ve [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) dosyalarını oku. Katkıda bulunarak eserini AGPL-3.0 altında lisanslamayı kabul edersin.
+
+<div align="center">
+<a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/issues/new?template=bug_report.yml">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-report-bug-dark.svg">
+    <img src="./assets/btn-report-bug.svg" height="52" alt="Hata bildir">
+  </picture>
+</a>
+<a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-star-dark.svg">
+    <img src="./assets/btn-star.svg" height="52" alt="Bu depoya yıldız ver">
+  </picture>
+</a>
+</div>
+
+---
+
+## 🛡️ Güvenlik
+
+Bir zafiyet mi buldun? Halka açık issue açma. [SECURITY.md](./SECURITY.md) dosyasındaki özel süreci izle.
+
+---
+
+## 📜 Lisans
+
+Letterboxd-Munfollow; [NOTICE](./NOTICE) dosyasındaki ek şartlarla birlikte **GNU Affero General Public License v3.0 (AGPL-3.0)** altında lisanslanmıştır. Kısaca:
+
+- Eksiksiz kaynak kodu AGPL-3.0 altında erişilebilir tuttuğun sürece (barındırılan, SaaS veya ağ kullanımı dahil, AGPL Bölüm 13) ve aşağıdaki yazar atfını koruduğun sürece bu eseri **ücretsiz** kullanabilir, inceleyebilir, değiştirebilir, dağıtabilir ve hatta para kazanabilirsin.
+- Bu eseri kapalı kaynaklı veya tescilli bir üründe kullanmak ya da kapalı bir SaaS olarak çalıştırmak için **ayrı, yazılı bir ticari lisans** gerekir; royalti veya gelir payı içerebilir. Bkz. [NOTICE](./NOTICE), Bölüm 8; benimle iletişime geç.
+
+### Atıf (zorunlu)
+
+AGPL-3.0 Bölüm 7(b) uyarınca aşağıdaki atıf; bu projenin her kopyasında, fork'unda veya dağıtımında görünür ve değiştirilmeden korunmalıdır:
+
+> **Miabeyefendi (Mustafa İhsan Albayrak)** - https://github.com/Miabeyefendi
+
+### Sorumluluk reddi
+
+Bu yazılım, hiçbir garanti olmaksızın "olduğu gibi" sunulur. Tamamen kendi riskinle çalıştırırsın ve kendi kullanımından, etkileştiği herhangi bir üçüncü taraf platformun (özellikle Letterboxd) kullanım koşullarına uymak dahil, yalnızca sen sorumlusun. Letterboxd bu projeyle bağlı veya onu onaylamış değildir; adı ve ticari markaları sahibine aittir. Yazar; hesap yasakları, veri kaybı veya başka herhangi bir zarardan, uygulanabilir yasanın izin verdiği azami ölçüde sorumlu değildir. Tam şartlar [LICENSE](./LICENSE) ve [NOTICE](./NOTICE) dosyalarındadır.
+
+---
+
+## 📬 İletişim
+
+- GitHub: [@Miabeyefendi](https://github.com/Miabeyefendi)
+- Ticari lisanslama veya gelir paylaşımı için GitHub profilim üzerinden bana ulaş.
+
+<div align="center">
+<br/>
+<img src="./assets/divider.svg" width="100%" height="3" alt="">
+<br/>
+<sub><b><a href="https://github.com/Miabeyefendi">Miabeyefendi</a></b> tarafından yapıldı</sub>
+</div>
