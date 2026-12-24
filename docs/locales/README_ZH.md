@@ -1,31 +1,31 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-  <img src="./assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/logo-dark.svg">
+  <img src="../../assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
 </picture>
 
 # Letterboxd-Munfollow
 
 **找出 Letterboxd 上没有回关你的人，然后批量取关、拉黑或解除拉黑。在浏览器控制台里运行，不用安装，不用密码。**
 
-[![许可证: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
+[![许可证: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](../../LICENSE)
 [![版本](https://img.shields.io/github/v/release/Miabeyefendi/Letterboxd-Munfollow?style=for-the-badge&color=F59E0B&label=version)](https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest)
 [![平台](https://img.shields.io/badge/Browser_Console-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](#-安装)
 [![状态](https://img.shields.io/badge/status-active-22C55E?style=for-the-badge)](#)
 [![作者](https://img.shields.io/badge/by-Miabeyefendi-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miabeyefendi)
 
-[English](./README.md) · [Türkçe](./README_TR.md) · [Español](./README_ES.md) · **简体中文** · [Русский](./README_RU.md)
+[English](../../README.md) · [Türkçe](./README_TR.md) · [Español](./README_ES.md) · **简体中文** · [Русский](./README_RU.md)
 
-[安装](#-安装) · [功能](#-亮点) · [用法](#-快速开始) · [配置](#️-配置) · [更新日志](./CHANGELOG.md)
+[安装](#-安装) · [功能](#-亮点) · [用法](#-快速开始) · [配置](#️-配置) · [更新日志](../../CHANGELOG.md)
 
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest">
-  <img src="./assets/btn-download.svg" height="52" alt="下载最新版本">
+  <img src="../../assets/btn-download.svg" height="52" alt="下载最新版本">
 </a>
-<a href="./CHANGELOG.md">
+<a href="../../CHANGELOG.md">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-changelog-dark.svg">
-    <img src="./assets/btn-changelog.svg" height="52" alt="更新日志">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-changelog-dark.svg">
+    <img src="../../assets/btn-changelog.svg" height="52" alt="更新日志">
   </picture>
 </a>
 
@@ -61,7 +61,7 @@
 
 ### 获取脚本
 
-打开 [`letterboxd-unfollow-check.js`](./letterboxd-unfollow-check.js) 并复制整个文件。这就是全部程序。
+打开 [`letterboxd-unfollow-check.js`](../../src/core/letterboxd-unfollow-check.js) 并复制整个文件。这就是全部程序。
 
 <details>
 <summary><b>更想用克隆？</b></summary>
@@ -111,9 +111,9 @@ git clone https://github.com/Miabeyefendi/Letterboxd-Munfollow.git
 
 ## 📖 文档
 
-- [**更新日志**](./CHANGELOG.md) - 每个版本改了什么
-- [**参与贡献**](./CONTRIBUTING.md) - 如何提交修改
-- [**安全**](./SECURITY.md) - 如何私下报告漏洞
+- [**更新日志**](../../CHANGELOG.md) - 每个版本改了什么
+- [**参与贡献**](../../CONTRIBUTING.md) - 如何提交修改
+- [**安全**](../../SECURITY.md) - 如何私下报告漏洞
 
 ---
 
@@ -165,19 +165,19 @@ git clone https://github.com/Miabeyefendi/Letterboxd-Munfollow.git
 
 ## 🤝 参与贡献
 
-欢迎贡献。请先阅读 [CONTRIBUTING.md](./CONTRIBUTING.md) 和 [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md)。提交贡献即表示你同意以 AGPL-3.0 许可你的成果。
+欢迎贡献。请先阅读 [CONTRIBUTING.md](../../CONTRIBUTING.md) 和 [CODE_OF_CONDUCT.md](../../CODE_OF_CONDUCT.md)。提交贡献即表示你同意以 AGPL-3.0 许可你的成果。
 
 <div align="center">
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/issues/new?template=bug_report.yml">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-report-bug-dark.svg">
-    <img src="./assets/btn-report-bug.svg" height="52" alt="报告问题">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-report-bug-dark.svg">
+    <img src="../../assets/btn-report-bug.svg" height="52" alt="报告问题">
   </picture>
 </a>
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/stargazers">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-star-dark.svg">
-    <img src="./assets/btn-star.svg" height="52" alt="给这个仓库点星">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-star-dark.svg">
+    <img src="../../assets/btn-star.svg" height="52" alt="给这个仓库点星">
   </picture>
 </a>
 </div>
@@ -186,16 +186,16 @@ git clone https://github.com/Miabeyefendi/Letterboxd-Munfollow.git
 
 ## 🛡️ 安全
 
-发现漏洞了？不要公开提 issue。请按 [SECURITY.md](./SECURITY.md) 中的私密流程处理。
+发现漏洞了？不要公开提 issue。请按 [SECURITY.md](../../SECURITY.md) 中的私密流程处理。
 
 ---
 
 ## 📜 许可证
 
-Letterboxd-Munfollow 依据 **GNU Affero General Public License v3.0 (AGPL-3.0)** 授权，并附带 [NOTICE](./NOTICE) 文件中的补充条款。简单说：
+Letterboxd-Munfollow 依据 **GNU Affero General Public License v3.0 (AGPL-3.0)** 授权，并附带 [NOTICE](../../NOTICE) 文件中的补充条款。简单说：
 
 - 只要你把完整源代码继续以 AGPL-3.0 提供出去（包括任何托管、SaaS 或网络形式的使用，见 AGPL 第 13 条），并保留下面的作者署名，你就可以**免费**使用、研究、修改、再分发本软件，甚至用它赚钱。
-- 若要把本作品用于闭源或专有产品，或作为闭源 SaaS 运行，你需要一份**单独的书面商业许可**，其中可能包含分成或版税。见 [NOTICE](./NOTICE) 第 8 节，并与我联系。
+- 若要把本作品用于闭源或专有产品，或作为闭源 SaaS 运行，你需要一份**单独的书面商业许可**，其中可能包含分成或版税。见 [NOTICE](../../NOTICE) 第 8 节，并与我联系。
 
 ### 署名（强制）
 
@@ -205,7 +205,7 @@ Letterboxd-Munfollow 依据 **GNU Affero General Public License v3.0 (AGPL-3.0)*
 
 ### 免责声明
 
-本软件按"原样"提供，不含任何形式的担保。你完全自担风险运行它，并对自己的使用独自负责，包括遵守它所交互的任何第三方平台的服务条款，尤其是 Letterboxd。Letterboxd 与本项目没有关联，也未为其背书；其名称和商标归其所有者。在适用法律允许的最大范围内，作者对账号封禁、数据丢失或任何其他损害不承担责任。完整条款见 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE) 文件。
+本软件按"原样"提供，不含任何形式的担保。你完全自担风险运行它，并对自己的使用独自负责，包括遵守它所交互的任何第三方平台的服务条款，尤其是 Letterboxd。Letterboxd 与本项目没有关联，也未为其背书；其名称和商标归其所有者。在适用法律允许的最大范围内，作者对账号封禁、数据丢失或任何其他损害不承担责任。完整条款见 [LICENSE](../../LICENSE) 与 [NOTICE](../../NOTICE) 文件。
 
 ---
 
@@ -216,7 +216,7 @@ Letterboxd-Munfollow 依据 **GNU Affero General Public License v3.0 (AGPL-3.0)*
 
 <div align="center">
 <br/>
-<img src="./assets/divider.svg" width="100%" height="3" alt="">
+<img src="../../assets/divider.svg" width="100%" height="3" alt="">
 <br/>
 <sub>由 <b><a href="https://github.com/Miabeyefendi">Miabeyefendi</a></b> 制作</sub>
 </div>

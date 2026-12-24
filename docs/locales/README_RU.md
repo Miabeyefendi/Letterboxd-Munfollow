@@ -1,31 +1,31 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-  <img src="./assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/logo-dark.svg">
+  <img src="../../assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
 </picture>
 
 # Letterboxd-Munfollow
 
 **Найдите тех, кто не подписан на вас в ответ на Letterboxd, и массово отпишитесь, заблокируйте или снимите блокировку. Работает в консоли браузера, без установки и без пароля.**
 
-[![Лицензия: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
+[![Лицензия: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](../../LICENSE)
 [![Версия](https://img.shields.io/github/v/release/Miabeyefendi/Letterboxd-Munfollow?style=for-the-badge&color=F59E0B&label=version)](https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest)
 [![Платформа](https://img.shields.io/badge/Browser_Console-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](#-установка)
 [![Статус](https://img.shields.io/badge/status-active-22C55E?style=for-the-badge)](#)
 [![Автор](https://img.shields.io/badge/by-Miabeyefendi-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miabeyefendi)
 
-[English](./README.md) · [Türkçe](./README_TR.md) · [Español](./README_ES.md) · [简体中文](./README_ZH.md) · **Русский**
+[English](../../README.md) · [Türkçe](./README_TR.md) · [Español](./README_ES.md) · [简体中文](./README_ZH.md) · **Русский**
 
-[Установка](#-установка) · [Возможности](#-главное) · [Использование](#-быстрый-старт) · [Настройки](#️-настройка) · [Изменения](./CHANGELOG.md)
+[Установка](#-установка) · [Возможности](#-главное) · [Использование](#-быстрый-старт) · [Настройки](#️-настройка) · [Изменения](../../CHANGELOG.md)
 
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest">
-  <img src="./assets/btn-download.svg" height="52" alt="Скачать последнюю версию">
+  <img src="../../assets/btn-download.svg" height="52" alt="Скачать последнюю версию">
 </a>
-<a href="./CHANGELOG.md">
+<a href="../../CHANGELOG.md">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-changelog-dark.svg">
-    <img src="./assets/btn-changelog.svg" height="52" alt="Изменения">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-changelog-dark.svg">
+    <img src="../../assets/btn-changelog.svg" height="52" alt="Изменения">
   </picture>
 </a>
 
@@ -61,7 +61,7 @@
 
 ### Получить скрипт
 
-Откройте [`letterboxd-unfollow-check.js`](./letterboxd-unfollow-check.js) и скопируйте файл целиком. Это и есть вся программа.
+Откройте [`letterboxd-unfollow-check.js`](../../src/core/letterboxd-unfollow-check.js) и скопируйте файл целиком. Это и есть вся программа.
 
 <details>
 <summary><b>Предпочитаете клонировать?</b></summary>
@@ -111,9 +111,9 @@ git clone https://github.com/Miabeyefendi/Letterboxd-Munfollow.git
 
 ## 📖 Документация
 
-- [**Изменения**](./CHANGELOG.md) - что поменялось в каждом релизе
-- [**Участие**](./CONTRIBUTING.md) - как прислать изменение
-- [**Безопасность**](./SECURITY.md) - как сообщить об уязвимости приватно
+- [**Изменения**](../../CHANGELOG.md) - что поменялось в каждом релизе
+- [**Участие**](../../CONTRIBUTING.md) - как прислать изменение
+- [**Безопасность**](../../SECURITY.md) - как сообщить об уязвимости приватно
 
 ---
 
@@ -165,19 +165,19 @@ git clone https://github.com/Miabeyefendi/Letterboxd-Munfollow.git
 
 ## 🤝 Участие
 
-Вклад приветствуется. Сначала прочитайте [CONTRIBUTING.md](./CONTRIBUTING.md) и [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md). Внося вклад, вы соглашаетесь лицензировать свою работу под AGPL-3.0.
+Вклад приветствуется. Сначала прочитайте [CONTRIBUTING.md](../../CONTRIBUTING.md) и [CODE_OF_CONDUCT.md](../../CODE_OF_CONDUCT.md). Внося вклад, вы соглашаетесь лицензировать свою работу под AGPL-3.0.
 
 <div align="center">
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/issues/new?template=bug_report.yml">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-report-bug-dark.svg">
-    <img src="./assets/btn-report-bug.svg" height="52" alt="Сообщить об ошибке">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-report-bug-dark.svg">
+    <img src="../../assets/btn-report-bug.svg" height="52" alt="Сообщить об ошибке">
   </picture>
 </a>
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/stargazers">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-star-dark.svg">
-    <img src="./assets/btn-star.svg" height="52" alt="Поставить звезду репозиторию">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-star-dark.svg">
+    <img src="../../assets/btn-star.svg" height="52" alt="Поставить звезду репозиторию">
   </picture>
 </a>
 </div>
@@ -186,16 +186,16 @@ git clone https://github.com/Miabeyefendi/Letterboxd-Munfollow.git
 
 ## 🛡️ Безопасность
 
-Нашли уязвимость? Не открывайте публичный issue. Следуйте приватной процедуре из [SECURITY.md](./SECURITY.md).
+Нашли уязвимость? Не открывайте публичный issue. Следуйте приватной процедуре из [SECURITY.md](../../SECURITY.md).
 
 ---
 
 ## 📜 Лицензия
 
-Letterboxd-Munfollow распространяется под **GNU Affero General Public License v3.0 (AGPL-3.0)** вместе с дополнительными условиями из файла [NOTICE](./NOTICE). Коротко:
+Letterboxd-Munfollow распространяется под **GNU Affero General Public License v3.0 (AGPL-3.0)** вместе с дополнительными условиями из файла [NOTICE](../../NOTICE). Коротко:
 
 - Вы можете бесплатно использовать, изучать, изменять, распространять и даже зарабатывать на этой работе, **при условии** что вы сохраняете полный исходный код доступным под AGPL-3.0, включая любое размещённое, SaaS или сетевое использование (AGPL, раздел 13), и сохраняете указанную ниже атрибуцию автора.
-- Для использования в закрытом или проприетарном продукте, а также для запуска в виде закрытого SaaS требуется **отдельная письменная коммерческая лицензия**, которая может включать роялти или долю дохода. См. [NOTICE](./NOTICE), раздел 8, и свяжитесь со мной.
+- Для использования в закрытом или проприетарном продукте, а также для запуска в виде закрытого SaaS требуется **отдельная письменная коммерческая лицензия**, которая может включать роялти или долю дохода. См. [NOTICE](../../NOTICE), раздел 8, и свяжитесь со мной.
 
 ### Атрибуция (обязательна)
 
@@ -205,7 +205,7 @@ Letterboxd-Munfollow распространяется под **GNU Affero Genera
 
 ### Отказ от ответственности
 
-Программа предоставляется «как есть», без каких-либо гарантий. Вы запускаете её целиком на свой страх и риск и несёте единоличную ответственность за собственное использование, включая соблюдение условий обслуживания любой сторонней платформы, с которой она взаимодействует, в частности Letterboxd. Letterboxd не связан с этим проектом и не одобряет его; название и товарные знаки принадлежат их владельцу. Автор не несёт ответственности за блокировки аккаунтов, потерю данных и любой другой ущерб в максимальной степени, допустимой применимым правом. Полные условия в файлах [LICENSE](./LICENSE) и [NOTICE](./NOTICE).
+Программа предоставляется «как есть», без каких-либо гарантий. Вы запускаете её целиком на свой страх и риск и несёте единоличную ответственность за собственное использование, включая соблюдение условий обслуживания любой сторонней платформы, с которой она взаимодействует, в частности Letterboxd. Letterboxd не связан с этим проектом и не одобряет его; название и товарные знаки принадлежат их владельцу. Автор не несёт ответственности за блокировки аккаунтов, потерю данных и любой другой ущерб в максимальной степени, допустимой применимым правом. Полные условия в файлах [LICENSE](../../LICENSE) и [NOTICE](../../NOTICE).
 
 ---
 
@@ -216,7 +216,7 @@ Letterboxd-Munfollow распространяется под **GNU Affero Genera
 
 <div align="center">
 <br/>
-<img src="./assets/divider.svg" width="100%" height="3" alt="">
+<img src="../../assets/divider.svg" width="100%" height="3" alt="">
 <br/>
 <sub>Сделано <b><a href="https://github.com/Miabeyefendi">Miabeyefendi</a></b></sub>
 </div>

@@ -1,31 +1,31 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-  <img src="./assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/logo-dark.svg">
+  <img src="../../assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
 </picture>
 
 # Letterboxd-Munfollow
 
 **Letterboxd'da seni geri takip etmeyenleri bul, sonra toplu olarak takipten çık, engelle veya engeli kaldır. Tarayıcı konsolunda çalışır, kurulum yok, şifre yok.**
 
-[![Lisans: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
+[![Lisans: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](../../LICENSE)
 [![Sürüm](https://img.shields.io/github/v/release/Miabeyefendi/Letterboxd-Munfollow?style=for-the-badge&color=F59E0B&label=version)](https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest)
 [![Platform](https://img.shields.io/badge/Browser_Console-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](#-kurulum)
 [![Durum](https://img.shields.io/badge/status-active-22C55E?style=for-the-badge)](#)
 [![Yazar](https://img.shields.io/badge/by-Miabeyefendi-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miabeyefendi)
 
-[English](./README.md) · **Türkçe** · [Español](./README_ES.md) · [简体中文](./README_ZH.md) · [Русский](./README_RU.md)
+[English](../../README.md) · **Türkçe** · [Español](./README_ES.md) · [简体中文](./README_ZH.md) · [Русский](./README_RU.md)
 
-[Kurulum](#-kurulum) · [Özellikler](#-öne-çıkanlar) · [Kullanım](#-hızlı-başlangıç) · [Ayarlar](#️-yapılandırma) · [Değişiklikler](./CHANGELOG.md)
+[Kurulum](#-kurulum) · [Özellikler](#-öne-çıkanlar) · [Kullanım](#-hızlı-başlangıç) · [Ayarlar](#️-yapılandırma) · [Değişiklikler](../../CHANGELOG.md)
 
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest">
-  <img src="./assets/btn-download.svg" height="52" alt="En son sürümü indir">
+  <img src="../../assets/btn-download.svg" height="52" alt="En son sürümü indir">
 </a>
-<a href="./CHANGELOG.md">
+<a href="../../CHANGELOG.md">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-changelog-dark.svg">
-    <img src="./assets/btn-changelog.svg" height="52" alt="Değişiklikler">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-changelog-dark.svg">
+    <img src="../../assets/btn-changelog.svg" height="52" alt="Değişiklikler">
   </picture>
 </a>
 
@@ -61,7 +61,7 @@
 
 ### Scripti al
 
-[`letterboxd-unfollow-check.js`](./letterboxd-unfollow-check.js) dosyasını aç ve tamamını kopyala. Programın tamamı bu.
+[`letterboxd-unfollow-check.js`](../../src/core/letterboxd-unfollow-check.js) dosyasını aç ve tamamını kopyala. Programın tamamı bu.
 
 <details>
 <summary><b>Klonlamayı mı tercih edersin?</b></summary>
@@ -111,9 +111,9 @@ Her şey panelden ayarlanır, dosyada hiçbir şey düzenlenmez.
 
 ## 📖 Belgeler
 
-- [**Değişiklikler**](./CHANGELOG.md) - her sürümde ne değişti
-- [**Katkıda bulunma**](./CONTRIBUTING.md) - nasıl değişiklik gönderilir
-- [**Güvenlik**](./SECURITY.md) - zafiyet nasıl özel olarak bildirilir
+- [**Değişiklikler**](../../CHANGELOG.md) - her sürümde ne değişti
+- [**Katkıda bulunma**](../../CONTRIBUTING.md) - nasıl değişiklik gönderilir
+- [**Güvenlik**](../../SECURITY.md) - zafiyet nasıl özel olarak bildirilir
 
 ---
 
@@ -165,19 +165,19 @@ Sekmeyi kapatmak veya yenilemek çalışmayı bitirir. Tamamlanmış işlemler t
 
 ## 🤝 Katkıda bulunma
 
-Katkılar memnuniyetle karşılanır. Önce [CONTRIBUTING.md](./CONTRIBUTING.md) ve [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) dosyalarını oku. Katkıda bulunarak eserini AGPL-3.0 altında lisanslamayı kabul edersin.
+Katkılar memnuniyetle karşılanır. Önce [CONTRIBUTING.md](../../CONTRIBUTING.md) ve [CODE_OF_CONDUCT.md](../../CODE_OF_CONDUCT.md) dosyalarını oku. Katkıda bulunarak eserini AGPL-3.0 altında lisanslamayı kabul edersin.
 
 <div align="center">
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/issues/new?template=bug_report.yml">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-report-bug-dark.svg">
-    <img src="./assets/btn-report-bug.svg" height="52" alt="Hata bildir">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-report-bug-dark.svg">
+    <img src="../../assets/btn-report-bug.svg" height="52" alt="Hata bildir">
   </picture>
 </a>
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/stargazers">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-star-dark.svg">
-    <img src="./assets/btn-star.svg" height="52" alt="Bu depoya yıldız ver">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-star-dark.svg">
+    <img src="../../assets/btn-star.svg" height="52" alt="Bu depoya yıldız ver">
   </picture>
 </a>
 </div>
@@ -186,16 +186,16 @@ Katkılar memnuniyetle karşılanır. Önce [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 ## 🛡️ Güvenlik
 
-Bir zafiyet mi buldun? Halka açık issue açma. [SECURITY.md](./SECURITY.md) dosyasındaki özel süreci izle.
+Bir zafiyet mi buldun? Halka açık issue açma. [SECURITY.md](../../SECURITY.md) dosyasındaki özel süreci izle.
 
 ---
 
 ## 📜 Lisans
 
-Letterboxd-Munfollow; [NOTICE](./NOTICE) dosyasındaki ek şartlarla birlikte **GNU Affero General Public License v3.0 (AGPL-3.0)** altında lisanslanmıştır. Kısaca:
+Letterboxd-Munfollow; [NOTICE](../../NOTICE) dosyasındaki ek şartlarla birlikte **GNU Affero General Public License v3.0 (AGPL-3.0)** altında lisanslanmıştır. Kısaca:
 
 - Eksiksiz kaynak kodu AGPL-3.0 altında erişilebilir tuttuğun sürece (barındırılan, SaaS veya ağ kullanımı dahil, AGPL Bölüm 13) ve aşağıdaki yazar atfını koruduğun sürece bu eseri **ücretsiz** kullanabilir, inceleyebilir, değiştirebilir, dağıtabilir ve hatta para kazanabilirsin.
-- Bu eseri kapalı kaynaklı veya tescilli bir üründe kullanmak ya da kapalı bir SaaS olarak çalıştırmak için **ayrı, yazılı bir ticari lisans** gerekir; royalti veya gelir payı içerebilir. Bkz. [NOTICE](./NOTICE), Bölüm 8; benimle iletişime geç.
+- Bu eseri kapalı kaynaklı veya tescilli bir üründe kullanmak ya da kapalı bir SaaS olarak çalıştırmak için **ayrı, yazılı bir ticari lisans** gerekir; royalti veya gelir payı içerebilir. Bkz. [NOTICE](../../NOTICE), Bölüm 8; benimle iletişime geç.
 
 ### Atıf (zorunlu)
 
@@ -205,7 +205,7 @@ AGPL-3.0 Bölüm 7(b) uyarınca aşağıdaki atıf; bu projenin her kopyasında,
 
 ### Sorumluluk reddi
 
-Bu yazılım, hiçbir garanti olmaksızın "olduğu gibi" sunulur. Tamamen kendi riskinle çalıştırırsın ve kendi kullanımından, etkileştiği herhangi bir üçüncü taraf platformun (özellikle Letterboxd) kullanım koşullarına uymak dahil, yalnızca sen sorumlusun. Letterboxd bu projeyle bağlı veya onu onaylamış değildir; adı ve ticari markaları sahibine aittir. Yazar; hesap yasakları, veri kaybı veya başka herhangi bir zarardan, uygulanabilir yasanın izin verdiği azami ölçüde sorumlu değildir. Tam şartlar [LICENSE](./LICENSE) ve [NOTICE](./NOTICE) dosyalarındadır.
+Bu yazılım, hiçbir garanti olmaksızın "olduğu gibi" sunulur. Tamamen kendi riskinle çalıştırırsın ve kendi kullanımından, etkileştiği herhangi bir üçüncü taraf platformun (özellikle Letterboxd) kullanım koşullarına uymak dahil, yalnızca sen sorumlusun. Letterboxd bu projeyle bağlı veya onu onaylamış değildir; adı ve ticari markaları sahibine aittir. Yazar; hesap yasakları, veri kaybı veya başka herhangi bir zarardan, uygulanabilir yasanın izin verdiği azami ölçüde sorumlu değildir. Tam şartlar [LICENSE](../../LICENSE) ve [NOTICE](../../NOTICE) dosyalarındadır.
 
 ---
 
@@ -216,7 +216,7 @@ Bu yazılım, hiçbir garanti olmaksızın "olduğu gibi" sunulur. Tamamen kendi
 
 <div align="center">
 <br/>
-<img src="./assets/divider.svg" width="100%" height="3" alt="">
+<img src="../../assets/divider.svg" width="100%" height="3" alt="">
 <br/>
 <sub><b><a href="https://github.com/Miabeyefendi">Miabeyefendi</a></b> tarafından yapıldı</sub>
 </div>

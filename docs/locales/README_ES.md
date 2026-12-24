@@ -1,31 +1,31 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-  <img src="./assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/logo-dark.svg">
+  <img src="../../assets/logo.svg" width="120" alt="Letterboxd-Munfollow">
 </picture>
 
 # Letterboxd-Munfollow
 
 **Descubre quién no te sigue de vuelta en Letterboxd y deja de seguir, bloquea o desbloquea en masa. Funciona en la consola del navegador, sin instalación y sin contraseña.**
 
-[![Licencia: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](./LICENSE)
+[![Licencia: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-A78BFA?style=for-the-badge&logo=gnu&logoColor=white)](../../LICENSE)
 [![Versión](https://img.shields.io/github/v/release/Miabeyefendi/Letterboxd-Munfollow?style=for-the-badge&color=F59E0B&label=version)](https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest)
 [![Plataforma](https://img.shields.io/badge/Browser_Console-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](#-instalación)
 [![Estado](https://img.shields.io/badge/status-active-22C55E?style=for-the-badge)](#)
 [![Autor](https://img.shields.io/badge/by-Miabeyefendi-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miabeyefendi)
 
-[English](./README.md) · [Türkçe](./README_TR.md) · **Español** · [简体中文](./README_ZH.md) · [Русский](./README_RU.md)
+[English](../../README.md) · [Türkçe](./README_TR.md) · **Español** · [简体中文](./README_ZH.md) · [Русский](./README_RU.md)
 
-[Instalación](#-instalación) · [Funciones](#-lo-destacado) · [Uso](#-inicio-rápido) · [Ajustes](#️-configuración) · [Cambios](./CHANGELOG.md)
+[Instalación](#-instalación) · [Funciones](#-lo-destacado) · [Uso](#-inicio-rápido) · [Ajustes](#️-configuración) · [Cambios](../../CHANGELOG.md)
 
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/releases/latest">
-  <img src="./assets/btn-download.svg" height="52" alt="Descargar la última versión">
+  <img src="../../assets/btn-download.svg" height="52" alt="Descargar la última versión">
 </a>
-<a href="./CHANGELOG.md">
+<a href="../../CHANGELOG.md">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-changelog-dark.svg">
-    <img src="./assets/btn-changelog.svg" height="52" alt="Cambios">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-changelog-dark.svg">
+    <img src="../../assets/btn-changelog.svg" height="52" alt="Cambios">
   </picture>
 </a>
 
@@ -61,7 +61,7 @@
 
 ### Conseguir el script
 
-Abre [`letterboxd-unfollow-check.js`](./letterboxd-unfollow-check.js) y copia el archivo entero. Ese es todo el programa.
+Abre [`letterboxd-unfollow-check.js`](../../src/core/letterboxd-unfollow-check.js) y copia el archivo entero. Ese es todo el programa.
 
 <details>
 <summary><b>¿Prefieres clonarlo?</b></summary>
@@ -111,9 +111,9 @@ Todo se ajusta en el panel, no se edita nada en el archivo.
 
 ## 📖 Documentación
 
-- [**Cambios**](./CHANGELOG.md) - qué cambió en cada versión
-- [**Contribuir**](./CONTRIBUTING.md) - cómo enviar un cambio
-- [**Seguridad**](./SECURITY.md) - cómo informar de una vulnerabilidad en privado
+- [**Cambios**](../../CHANGELOG.md) - qué cambió en cada versión
+- [**Contribuir**](../../CONTRIBUTING.md) - cómo enviar un cambio
+- [**Seguridad**](../../SECURITY.md) - cómo informar de una vulnerabilidad en privado
 
 ---
 
@@ -165,19 +165,19 @@ Cerrar o recargar la pestaña termina la ejecución. Las acciones ya completadas
 
 ## 🤝 Contribuir
 
-Las contribuciones son bienvenidas. Lee primero [CONTRIBUTING.md](./CONTRIBUTING.md) y [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md). Al contribuir aceptas licenciar tu trabajo bajo la AGPL-3.0.
+Las contribuciones son bienvenidas. Lee primero [CONTRIBUTING.md](../../CONTRIBUTING.md) y [CODE_OF_CONDUCT.md](../../CODE_OF_CONDUCT.md). Al contribuir aceptas licenciar tu trabajo bajo la AGPL-3.0.
 
 <div align="center">
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/issues/new?template=bug_report.yml">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-report-bug-dark.svg">
-    <img src="./assets/btn-report-bug.svg" height="52" alt="Informar de un fallo">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-report-bug-dark.svg">
+    <img src="../../assets/btn-report-bug.svg" height="52" alt="Informar de un fallo">
   </picture>
 </a>
 <a href="https://github.com/Miabeyefendi/Letterboxd-Munfollow/stargazers">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-star-dark.svg">
-    <img src="./assets/btn-star.svg" height="52" alt="Dar una estrella a este repositorio">
+    <source media="(prefers-color-scheme: dark)" srcset="../../assets/btn-star-dark.svg">
+    <img src="../../assets/btn-star.svg" height="52" alt="Dar una estrella a este repositorio">
   </picture>
 </a>
 </div>
@@ -186,16 +186,16 @@ Las contribuciones son bienvenidas. Lee primero [CONTRIBUTING.md](./CONTRIBUTING
 
 ## 🛡️ Seguridad
 
-¿Has encontrado una vulnerabilidad? No abras una incidencia pública. Sigue el proceso privado descrito en [SECURITY.md](./SECURITY.md).
+¿Has encontrado una vulnerabilidad? No abras una incidencia pública. Sigue el proceso privado descrito en [SECURITY.md](../../SECURITY.md).
 
 ---
 
 ## 📜 Licencia
 
-Letterboxd-Munfollow está licenciado bajo la **GNU Affero General Public License v3.0 (AGPL-3.0)**, junto con los términos suplementarios del archivo [NOTICE](./NOTICE). En resumen:
+Letterboxd-Munfollow está licenciado bajo la **GNU Affero General Public License v3.0 (AGPL-3.0)**, junto con los términos suplementarios del archivo [NOTICE](../../NOTICE). En resumen:
 
 - Puedes usar, estudiar, modificar, redistribuir e incluso ganar dinero con esta obra de forma gratuita, **siempre que** mantengas el código fuente completo disponible bajo la AGPL-3.0, incluido cualquier uso alojado, SaaS o en red (AGPL Sección 13), y conserves la atribución de autoría indicada abajo.
-- Para usar esta obra en un producto propietario o de código cerrado, o para ejecutarla como un SaaS cerrado, necesitas una **licencia comercial escrita aparte**, que puede incluir regalías o reparto de ingresos. Consulta [NOTICE](./NOTICE), Sección 8, y contacta conmigo.
+- Para usar esta obra en un producto propietario o de código cerrado, o para ejecutarla como un SaaS cerrado, necesitas una **licencia comercial escrita aparte**, que puede incluir regalías o reparto de ingresos. Consulta [NOTICE](../../NOTICE), Sección 8, y contacta conmigo.
 
 ### Atribución (obligatoria)
 
@@ -205,7 +205,7 @@ Según la Sección 7(b) de la AGPL-3.0, la siguiente atribución debe conservars
 
 ### Descargo de responsabilidad
 
-Este software se proporciona "tal cual", sin garantía de ningún tipo. Lo ejecutas por tu cuenta y riesgo y eres la única persona responsable de tu propio uso, incluido el cumplimiento de los términos de servicio de cualquier plataforma de terceros con la que interactúe, en particular Letterboxd. Letterboxd no está afiliado a este proyecto ni lo respalda; su nombre y sus marcas pertenecen a su propietario. El autor no acepta responsabilidad alguna por bloqueos de cuenta, pérdida de datos ni ningún otro daño, en la máxima medida permitida por la ley aplicable. Los términos completos están en los archivos [LICENSE](./LICENSE) y [NOTICE](./NOTICE).
+Este software se proporciona "tal cual", sin garantía de ningún tipo. Lo ejecutas por tu cuenta y riesgo y eres la única persona responsable de tu propio uso, incluido el cumplimiento de los términos de servicio de cualquier plataforma de terceros con la que interactúe, en particular Letterboxd. Letterboxd no está afiliado a este proyecto ni lo respalda; su nombre y sus marcas pertenecen a su propietario. El autor no acepta responsabilidad alguna por bloqueos de cuenta, pérdida de datos ni ningún otro daño, en la máxima medida permitida por la ley aplicable. Los términos completos están en los archivos [LICENSE](../../LICENSE) y [NOTICE](../../NOTICE).
 
 ---
 
@@ -216,7 +216,7 @@ Este software se proporciona "tal cual", sin garantía de ningún tipo. Lo ejecu
 
 <div align="center">
 <br/>
-<img src="./assets/divider.svg" width="100%" height="3" alt="">
+<img src="../../assets/divider.svg" width="100%" height="3" alt="">
 <br/>
 <sub>Creado por <b><a href="https://github.com/Miabeyefendi">Miabeyefendi</a></b></sub>
 </div>

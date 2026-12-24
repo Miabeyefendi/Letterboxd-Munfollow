@@ -15,7 +15,7 @@
 [![Status](https://img.shields.io/badge/status-active-22C55E?style=for-the-badge)](#)
 [![Author](https://img.shields.io/badge/by-Miabeyefendi-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miabeyefendi)
 
-**English** · [Türkçe](./README_TR.md) · [Español](./README_ES.md) · [简体中文](./README_ZH.md) · [Русский](./README_RU.md)
+**English** · [Türkçe](./docs/locales/README_TR.md) · [Español](./docs/locales/README_ES.md) · [简体中文](./docs/locales/README_ZH.md) · [Русский](./docs/locales/README_RU.md)
 
 [Install](#-installation) · [Features](#-highlights) · [Usage](#-quick-start) · [Config](#️-configuration) · [Changelog](./CHANGELOG.md)
 
@@ -61,7 +61,7 @@
 
 ### Get the script
 
-Open [`letterboxd-unfollow-check.js`](./letterboxd-unfollow-check.js) and copy the whole file. That is the entire program.
+Open [`letterboxd-unfollow-check.js`](./src/core/letterboxd-unfollow-check.js) and copy the whole file. That is the entire program.
 
 <details>
 <summary><b>Prefer to clone it?</b></summary>
